@@ -1,0 +1,17 @@
+name:                capstone-backend
+version:             0.1.0.0
+build-type:          Simple
+cabal-version:       >=1.10
+
+executable capstone-backend
+  hs-source-dirs:      src
+  main-is:             Main.hs
+  other-modules:       API, Analytics, Historical, LiveData
+  default-language:    Haskell2010
+  build-depends:       base >= 4.7 && < 5
+                     , servant-server
+                     , wai
+                     , wai-cors
+                     , warp
+                     , aeson
+                     , text
